@@ -80,7 +80,7 @@ export default function LynLiliRentalCleaningBanner({
               }}
             >
               Lyn & Lili’s Tidy House handles Airbnb turnovers, vacation rental
-              cleaning, lake homes, deep cleans, and guest-ready spaces around
+              cleaning, lake homes, deep cleans, and optional hot tub care around
               Hot Springs.
             </span>
           </div>
@@ -112,9 +112,9 @@ export default function LynLiliRentalCleaningBanner({
             </a>
 
             <a
-              href="https://www.lynandlilistidyhouse.com/locations/hot-springs-ar"
+              href="https://www.lynandlilistidyhouse.com/locations/hot-springs-ar/airbnb-cleaning?utm_source=hotspringsarkansas.org&utm_medium=referral&utm_campaign=rental_cleaning"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer sponsored"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
@@ -129,7 +129,7 @@ export default function LynLiliRentalCleaningBanner({
                 whiteSpace: "nowrap",
               }}
             >
-              View Services
+              Rental Cleaning & Hot Tub Care
             </a>
           </div>
         </div>

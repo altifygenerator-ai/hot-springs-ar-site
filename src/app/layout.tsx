@@ -4,12 +4,11 @@ import { Analytics } from "@vercel/analytics/react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AnalyticsClickTracker from "@/components/AnalyticsClickTracker";
+import { site } from "@/data/site";
 import "./globals.css";
 
-const siteUrl = "https://hotspringsarkansas.org";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(site.url),
 
   verification: {
     google: "AFQuEhVgUdyUay552rz7wj6VFNfCWFxMGAFGPWyEvjE",
@@ -153,7 +152,7 @@ export const metadata: Metadata = {
       "Hot Springs Arkansas Guide | Things To Do, Restaurants, Hotels, Cabins & Travel Info",
     description:
       "Plan a Hot Springs, Arkansas trip with local guides to Bathhouse Row, Lake Hamilton, Oaklawn, restaurants, hotels, cabins, free things to do, local businesses, history, and visitor trip planning.",
-    url: siteUrl,
+    url: site.url,
     siteName: "Hot Springs Arkansas Guide",
     images: [
       {
@@ -177,7 +176,7 @@ export const metadata: Metadata = {
   },
 
   alternates: {
-    canonical: siteUrl,
+    canonical: site.url,
   },
 
   robots: {

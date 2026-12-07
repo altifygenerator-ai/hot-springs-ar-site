@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: EventPageProps) {
   }
 
   return {
+    alternates: { canonical: `/events/${encodeURIComponent(event.slug)}` },
     title: `${event.title} | Hot Springs Arkansas Events`,
     description:
       event.description ||

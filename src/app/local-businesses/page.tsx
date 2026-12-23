@@ -143,6 +143,7 @@ function BusinessCard({
 
   return (
     <article
+      data-nstp-business-name={business.name}
       className="group overflow-hidden rounded-[1.5rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
       style={{ borderColor: "var(--border)" }}
     >

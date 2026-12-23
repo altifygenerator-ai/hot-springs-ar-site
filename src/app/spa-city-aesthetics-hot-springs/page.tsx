@@ -200,6 +200,7 @@ export default function SpaCityAestheticsPage() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href={business.booking}
+                data-nstp-detail-business={business.name}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-black transition hover:-translate-y-0.5"
@@ -662,6 +663,7 @@ export default function SpaCityAestheticsPage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href={business.booking}
+                data-nstp-detail-business={business.name}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-black transition hover:-translate-y-0.5"
@@ -675,6 +677,7 @@ export default function SpaCityAestheticsPage() {
 
                 <a
                   href={business.directions}
+                data-nstp-detail-business={business.name}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center rounded-full border px-6 py-3 text-sm font-bold transition hover:-translate-y-0.5"

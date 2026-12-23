@@ -346,6 +346,7 @@ export default function RestaurantsPage() {
 
             <div className="space-y-8">
               <a
+                data-nstp-business-name={mainRestaurant.name}
                 href={
                   mainRestaurant.website ??
                   mainRestaurant.directions ??
@@ -421,6 +422,7 @@ export default function RestaurantsPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     key={place.name}
+                    data-nstp-business-name={place.name}
                     {...businessClickTracking({
                       action: place.website ? "website" : place.directions ? "directions" : "view-details",
                       business: place.name,
@@ -561,6 +563,7 @@ export default function RestaurantsPage() {
             {priorityRestaurants.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group overflow-hidden rounded-[2rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >
@@ -649,6 +652,7 @@ export default function RestaurantsPage() {
             {remainingRestaurants.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >

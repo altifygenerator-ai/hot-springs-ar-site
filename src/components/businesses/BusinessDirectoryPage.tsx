@@ -79,6 +79,7 @@ function DirectoryCard({
 
   return (
     <article
+      data-nstp-business-name={business.name}
       className="group overflow-hidden rounded-[1.5rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
       style={{ borderColor: "var(--border)" }}
     >
@@ -328,6 +329,7 @@ export default function BusinessDirectoryPage({
 
             <div className="grid items-start gap-6 lg:grid-cols-[1.05fr_0.95fr]">
               <a
+                data-nstp-business-name={mainBusiness.name}
                 href={getBusinessHref(mainBusiness)}
                 target={isExternalHref(getBusinessHref(mainBusiness)) ? "_blank" : undefined}
                 rel={isExternalHref(getBusinessHref(mainBusiness)) ? "noopener noreferrer" : undefined}

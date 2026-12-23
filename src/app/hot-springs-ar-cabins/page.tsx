@@ -154,6 +154,7 @@ export default function CabinsPage() {
 
             <div className="space-y-8">
               <a
+                data-nstp-business-name={mainCabin.name}
                 href={
                   mainCabin.website ?? mainCabin.directions ?? mainCabin.href ?? "#"
                 }
@@ -224,6 +225,7 @@ export default function CabinsPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     key={place.name}
+                    data-nstp-business-name={place.name}
                     {...businessClickTracking({
                       action: place.website ? "website" : place.directions ? "directions" : "view-details",
                       business: place.name,
@@ -327,6 +329,7 @@ export default function CabinsPage() {
             {priorityCabins.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group overflow-hidden rounded-[2rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >
@@ -436,6 +439,7 @@ export default function CabinsPage() {
             {remainingCabins.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >

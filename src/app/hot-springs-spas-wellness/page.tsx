@@ -297,6 +297,7 @@ export default function HotSpringsSpasWellnessPage() {
           </div>
 
           <article
+            data-nstp-business-name={featuredBusiness.name}
             className="overflow-hidden rounded-[2rem] border bg-[color:var(--surface)] shadow-[var(--shadow)]"
             style={{ borderColor: "var(--border)" }}
           >
@@ -520,6 +521,7 @@ export default function HotSpringsSpasWellnessPage() {
             {spaBusinesses.map((business) => (
               <article
                 key={business.name}
+                data-nstp-business-name={business.name}
                 className="group overflow-hidden rounded-[1.75rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >

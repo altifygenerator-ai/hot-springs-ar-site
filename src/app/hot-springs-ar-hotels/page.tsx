@@ -335,6 +335,7 @@ export default function HotelsPage() {
 
             <div className="space-y-8">
               <a
+                data-nstp-business-name={mainHotel.name}
                 href={
                   mainHotel.website ?? mainHotel.directions ?? mainHotel.href ?? "#"
                 }
@@ -405,6 +406,7 @@ export default function HotelsPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     key={place.name}
+                    data-nstp-business-name={place.name}
                     {...businessClickTracking({
                       action: place.website ? "website" : place.directions ? "directions" : "view-details",
                       business: place.name,
@@ -577,6 +579,7 @@ export default function HotelsPage() {
             {priorityHotels.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group overflow-hidden rounded-[2rem] border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >
@@ -665,6 +668,7 @@ export default function HotelsPage() {
             {remainingHotels.map((place) => (
               <div
                 key={place.name}
+                data-nstp-business-name={place.name}
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border bg-[color:var(--surface)] shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
                 style={{ borderColor: "var(--border)" }}
               >

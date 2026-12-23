@@ -34,7 +34,12 @@ export default function NstpReachTracker() {
           return;
         }
         const listing=anchor.closest<HTMLElement>("[data-nstp-business-name]");
-        const business_name=listing?.dataset.nstpBusinessName;
+        const detail=anchor.dataset.nstpDetailBusiness;
+        const business_name=detail||listing?.dataset.nstpBusinessName;
+        if(detail){
+          if(["http:","https:"].includes(url.protocol))report({measurement_version:2,event:"website_click",href:url.href,business_name:detail,path:window.location.pathname,placement:"city-business-detail"});
+          return;
+        }
         if(url.protocol==="tel:"){
           if(business_name)report({measurement_version:2,event:"phone_click",href:url.href,business_name,path:window.location.pathname,placement:"city-listed-card"});
           return;

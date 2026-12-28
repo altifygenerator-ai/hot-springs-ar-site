@@ -151,20 +151,18 @@ function BusinessCard({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        {...(business.featured
-          ? businessClickTracking({
-              action: business.website ? "website" : business.directions ? "directions" : "view-details",
-              business: business.name,
-              page: "/local-businesses",
-              placement: "local-businesses-featured-card",
-              placementType: getPlacementType(business.name),
-            })
-          : {})}
+        {...businessClickTracking({
+          action: business.website ? "website" : business.directions ? "directions" : "view-details",
+          business: business.name,
+          page: "/local-businesses",
+          placement: business.featured ? "local-businesses-featured-card" : "local-businesses-basic-card",
+          placementType: getPlacementType(business.name),
+        })}
       >
         <div className="relative h-48 overflow-hidden bg-[color:var(--surface-strong)]">
           <img
             src={business.image}
-            alt={business.name}
+            alt={business.image === "/images/categories/local-business.webp" || business.image === "/images/shopping/shopping-hero.webp" ? "Hot Springs guide category image" : business.name}
             className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
           />
 

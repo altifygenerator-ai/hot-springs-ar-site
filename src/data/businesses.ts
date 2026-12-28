@@ -1394,4 +1394,65 @@ export const businesses: Business[] = [
     href: "/hot-springs-ar-restaurants",
   },
 
+  {
+    "name": "First Valley Accounting",
+    "category": "Local Service",
+    "type": "Bookkeeping • Monthly Reconciliations",
+    "description": "First Valley Accounting serves Hot Springs businesses with monthly bookkeeping and reconciliations, including matching vacation rental booking deposits with platform fees and organizing cleaning and repair expenses. Service area only; no walk-in office in Hot Springs.",
+    "phone": "888-998-8005",
+    "website": "https://www.firstvalleyaccounting.com/",
+    "image": "/images/categories/local-business.webp",
+    "href": "https://www.firstvalleyaccounting.com/"
+  },
+  {
+    "name": "Trip H Land Services LLC",
+    "category": "Local Service",
+    "type": "Forestry Mulching • Grading • Land Services",
+    "description": "Trip H Land Services works with homeowners and contractors in Hot Springs, offering forestry mulching, brush cutting, grading, driveway repair, house pad preparation, pond cleanout, demolition and snow removal. Call Monday through Friday for a quote.",
+    "phone": "501-520-9731",
+    "address": "3434 Albert Pike Rd, Hot Springs, AR 71913",
+    "website": "https://www.triphlandservices.com/",
+    "image": "/images/categories/local-business.webp",
+    "href": "https://www.triphlandservices.com/"
+  },
+  {
+    "name": "Salted Chef",
+    "category": "Local Service",
+    "type": "In-Home Personal Chef • Meal Preparation",
+    "description": "Salted Chef provides in-home personal chef services in Hot Springs, preparing meals in your kitchen around food preferences and dietary needs. Contact the company to discuss menus, serving sizes and availability for your address.",
+    "phone": "800-234-5924",
+    "website": "https://saltedchef.com/hotsprings/",
+    "image": "/images/categories/local-business.webp",
+    "href": "https://saltedchef.com/hotsprings/"
+  },
+  {
+    "name": "Black Magic Tattoo & Piercing",
+    "category": "Shopping",
+    "type": "Custom Tattoos • Piercing • Body Jewelry",
+    "description": "A locally owned tattoo and piercing studio near Oaklawn offering custom tattoos, professional body piercings, dermals and body jewelry from titanium to solid 18k gold. The remodeled Victorian gothic-inspired studio welcomes walk-ins.",
+    "phone": "501-701-4121",
+    "address": "1705 Central Avenue, Hot Springs, AR",
+    "website": "https://blackmagichotsprings.com/",
+    "image": "/images/shopping/shopping-hero.webp",
+    "href": "https://blackmagichotsprings.com/"
+  },
+  {
+    "name": "Vital Link Courier LLC",
+    "category": "Local Service",
+    "type": "Courier • Same-Day Delivery • Time-Critical Transport",
+    "description": "A locally operated 24/7 direct-drive courier serving Hot Springs, Garland County, Central Arkansas and statewide destinations. Services include time-critical medical and pharmaceutical transport, legal documents, and critical parts and supplies, with scheduled, same-day and next-day delivery options.",
+    "phone": "501-799-7779",
+    "website": "https://www.vitallinkcourier.net/",
+    "image": "/images/categories/local-business.webp",
+    "href": "https://www.vitallinkcourier.net/"
+  },
+  {
+    "name": "Seaton Hibbs Elite Painting LLC",
+    "category": "Local Service",
+    "type": "Interior & Exterior Painting • Cabinet Painting • Pressure Washing",
+    "description": "Based in Bonnerdale and serving Hot Springs and surrounding communities, Seaton Hibbs Elite Painting offers residential interior and exterior painting, cabinet painting, pressure washing and free estimates.",
+    "website": "https://elitepaintingbiz.carrd.co/",
+    "image": "/images/categories/local-business.webp",
+    "href": "https://elitepaintingbiz.carrd.co/"
+  },
 ];

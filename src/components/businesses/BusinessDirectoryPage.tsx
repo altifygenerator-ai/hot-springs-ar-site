@@ -97,7 +97,7 @@ function DirectoryCard({
         <div className="relative h-48 overflow-hidden bg-[color:var(--surface-strong)]">
           <img
             src={business.image}
-            alt={business.name}
+            alt={business.image === "/images/categories/local-business.webp" || business.image === "/images/shopping/shopping-hero.webp" ? "Hot Springs guide category image" : business.name}
             className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
           />
 

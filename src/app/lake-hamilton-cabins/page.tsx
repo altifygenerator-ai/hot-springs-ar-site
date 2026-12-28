@@ -68,6 +68,7 @@ const otherStays = [
     address: "Hot Springs, AR 71913",
     locationLabel: "Location",
     locationNote: "Guests receive the street address after booking.",
+    phone: "501-420-3310",
     href: "https://scottforgelakehouse.com",
   },
   {
@@ -349,6 +350,7 @@ export default function LakeHamiltonCabinsPage() {
             {otherStays.map((stay) => (
               <article
                 key={stay.name}
+                data-nstp-business-name={stay.name}
                 className="rounded-3xl border bg-[color:var(--surface)] p-6 shadow-sm"
                 style={{ borderColor: "var(--border)" }}
               >
@@ -377,7 +379,7 @@ export default function LakeHamiltonCabinsPage() {
                   )}
                   {stay.phone && (
                     <p style={{ color: "var(--text)" }}>
-                      <strong>Phone:</strong> {stay.phone}
+                      <strong>Phone:</strong> {stay.name === "Scott Forge Lake House" ? <a href="tel:5014203310" {...businessClickTracking({action:"phone", business:stay.name, page:"/lake-hamilton-cabins", placement:"basic-lake-hamilton-stays", placementType:"editorial"})} className="underline underline-offset-4">{stay.phone}</a> : stay.phone}
                     </p>
                   )}
                 </div>

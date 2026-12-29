@@ -26,7 +26,7 @@ export default function Hero({
   secondaryCta,
 }: HeroProps) {
   return (
-    <section className="relative flex min-h-[720px] items-center overflow-hidden">
+    <section className="relative flex min-h-[540px] items-center md:min-h-[720px] overflow-hidden">
       {/* IMAGE */}
       <div className="absolute inset-0">
         <img
@@ -58,7 +58,7 @@ export default function Hero({
       />
 
       {/* CONTENT */}
-      <div className="container relative z-10 py-24">
+      <div className="container relative z-10 py-12 sm:py-16 md:py-24">
         <div className="max-w-[720px]">
           {eyebrow && (
             <p
@@ -70,7 +70,7 @@ export default function Hero({
           )}
 
           <h1
-            className="mb-5 max-w-[900px] text-[clamp(3rem,6vw,5.4rem)] font-bold leading-[1.02]"
+            className="mb-5 max-w-[900px] text-[clamp(2.5rem,6vw,5.4rem)] font-bold leading-[1.02]"
             style={{ color: "var(--green)" }}
           >
             {title}
@@ -78,7 +78,7 @@ export default function Hero({
 
           {description && (
             <p
-              className="mb-8 max-w-[620px] text-lg leading-relaxed"
+              className="mb-8 max-w-[620px] text-base leading-relaxed md:text-lg"
               style={{ color: "var(--text)" }}
             >
               {description}
@@ -90,7 +90,7 @@ export default function Hero({
               {primaryCta && (
                 <Link
                   href={primaryCta.href}
-                  className="inline-flex items-center justify-center rounded-full px-6 py-4 text-sm font-bold transition hover:opacity-90"
+                  className="inline-flex items-center justify-center rounded-full border border-transparent px-6 py-4 text-sm font-bold transition hover:opacity-90"
                   style={{
                     background: "var(--accent)",
                     color: "#ffffff",

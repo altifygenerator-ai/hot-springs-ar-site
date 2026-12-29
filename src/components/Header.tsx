@@ -112,7 +112,7 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
-              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer">Shop Arkansas</a>
+              <a href="https://natural-state-illustrated.printify.me/" data-shop-placement="desktop_nav" target="_blank" rel="noopener noreferrer">Shop Arkansas</a>
             </div>
           </div>
 
@@ -195,7 +195,7 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
-              <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>Shop Arkansas</a>
+              <a href="https://natural-state-illustrated.printify.me/" data-shop-placement="mobile_nav" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>Shop Arkansas</a>
             </details>
 
             <details className="hot-mobile-menu-group">

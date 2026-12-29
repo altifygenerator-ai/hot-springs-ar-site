@@ -1,5 +1,6 @@
 import { unstable_noStore as noStore } from "next/cache";
 import { supabaseAdmin } from "./supabase/server";
+import { publicEventDuplicateSlugFilter } from "./public-event-aliases";
 
 export type EventStatus = "draft" | "pending" | "approved" | "rejected";
 
@@ -60,6 +61,7 @@ export async function getApprovedEvents() {
     .from("events")
     .select("*")
     .eq("status", "approved")
+    .not("slug", "in", publicEventDuplicateSlugFilter)
     .order("start_date", { ascending: true })
     .order("start_time", { ascending: true });
 
@@ -80,6 +82,7 @@ export async function getUpcomingApprovedEvents(limit = 12) {
     .from("events")
     .select("*")
     .eq("status", "approved")
+    .not("slug", "in", publicEventDuplicateSlugFilter)
     .gte("start_date", today)
     .order("start_date", { ascending: true })
     .order("start_time", { ascending: true })
@@ -113,6 +116,7 @@ export async function getWeekendEvents() {
     .from("events")
     .select("*")
     .eq("status", "approved")
+    .not("slug", "in", publicEventDuplicateSlugFilter)
     .gte("start_date", start)
     .lte("start_date", end)
     .order("start_date", { ascending: true })

@@ -2826,6 +2826,19 @@ p {
     transform 0.18s ease;
 }
 
+/* Keep the rightmost Articles menu inside the viewport without changing other menus. */
+.hot-desktop-nav .nav-dropdown:last-of-type .dropdown-menu {
+  left: auto;
+  right: 0;
+  width: max-content;
+  max-width: min(360px, calc(100vw - 48px));
+}
+
+.hot-desktop-nav .nav-dropdown:last-of-type .dropdown-menu a {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .hot-desktop-nav .nav-dropdown:hover .dropdown-menu,
 .hot-desktop-nav .nav-dropdown:focus-within .dropdown-menu {
   opacity: 1;

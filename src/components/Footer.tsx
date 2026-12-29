@@ -106,6 +106,9 @@ function FooterGroup({
             {link.label}
           </Link>
         ))}
+        {title === "Food & Local" && (
+          <a href="https://natural-state-illustrated.printify.me/" target="_blank" rel="noopener noreferrer">Shop Arkansas</a>
+        )}
       </div>
     </div>
   );

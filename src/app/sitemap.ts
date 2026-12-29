@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/data/site";
 import { supabaseAdmin } from "@/lib/supabase/server";
+import { publicEventDuplicateSlugFilter } from "@/lib/public-event-aliases";
 
 const contentUpdated = new Date("2026-09-20T00:00:00-05:00");
 
@@ -199,7 +200,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { data: events, error } = await supabaseAdmin
     .from("events")
     .select("slug, updated_at, start_date, end_date")
-    .eq("status", "approved");
+    .eq("status", "approved")
+    .not("slug", "in", publicEventDuplicateSlugFilter);
 
   if (error) {
     console.error("Sitemap event query failed:", error.message);
